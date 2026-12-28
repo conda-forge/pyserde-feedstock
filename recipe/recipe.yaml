@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyserde
-  version: "0.38.1"
+  version: "0.38.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: bf4c2ed55713e200516e288c75fc86fd7b3e4804ea0b111182958c9910f5d84d
+  sha256: ba9b4cd193be64ab6962e7702194788804a1f70ce269c6cd303e05560bff536a
 
 build:
   number: 0
